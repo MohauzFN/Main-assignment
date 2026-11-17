@@ -1,1 +1,4 @@
-# Main-assignment
+Mohau Mokati
+36023967
+MATHEMATICAL AND STATISTICAL METHODS, Answers to coursework.
+c60233967-Q1.py, c60233967-Q2.py and c60233967-Q3.py
